@@ -1,0 +1,36 @@
+.header-box{ display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  border: solid black 2px;
+  background-color: blanchedalmond;
+
+}
+
+.LogoCountainer{display: flex;
+  flex-direction: row;
+  margin: 12px;}
+
+.NavLink{display: flex;
+  flex-direction: row;
+  margin-left: 23%;}
+
+
+img {
+  width: 100px;
+  height: auto;
+}
+ul{display: flex;
+  flex-direction: row;
+  height: fit-content;
+  padding-inline-start: 60px;
+}
+li{display: flex;
+  flex-direction: row;
+  margin: 5px;
+}
+input{height: fit-content;
+margin-top: 20px;
+margin-left: 180px;}
+
+

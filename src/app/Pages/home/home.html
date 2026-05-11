@@ -1,0 +1,40 @@
+<div class="Intro">
+  <div class="Presentation">
+    <h1>Bienvenue au petit village</h1>
+    <section>
+      <img src="/Astérix-home.jpg" alt="Astérix à Gauche" class="Astérix">
+      <div class="TextIntro">
+        Au petit village venez découvrir (ou redécouvrir) l'univers de BD Français d'Astérix et Obélix ;
+        petit ou grand il n'y a pas d'âges pour plonger dans cet univers intemporel.
+      </div>
+      <img src="/Obélix-home.jpg" alt="Obélix à droite" class="Obélix">
+    </section>
+  </div>
+
+  <div class="ProductList">
+    <div class="TriProduct">
+      <h1>Emmène nous avec toi</h1>
+
+      <!-- Barre de recherche -->
+      <input type="text" placeholder="Rechercher un produit..." [(ngModel)]="searchText" (input)="filterProducts()">
+
+      <!-- Boutons de tri -->
+      <div class="sort-buttons">
+        <button (click)="sortAsc()">Tri croissant</button>
+        <button (click)="sortDesc()">Tri décroissant</button>
+      </div>
+
+      <h2>Nos Produits</h2>
+
+      <!-- Affichage des cartes filtrées -->
+      <div class="cards-container">
+        <ul>
+          <li *ngFor="let product of filteredProducts">
+            <app-product-card [product]="product"></app-product-card>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>

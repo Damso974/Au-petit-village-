@@ -1,1 +1,22 @@
-/* You can add global styles to this file, and also import other style files */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+header{margin-top: 1px;}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: brown;
+}
+
+footer {
+  margin-top: auto;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
